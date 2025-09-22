@@ -6,6 +6,7 @@ import model.dao.SellerDao;
 import model.entities.Department;
 import model.entities.Seller;
 
+import java.time.LocalDate;
 import java.util.List;
 
 public class Main {
@@ -22,8 +23,17 @@ public class Main {
         List<Seller> result = sellerDao.findByDepartment(dep);
         result.forEach(System.out::println);
 
-        System.out.println("\n===== TEST 2: seller findByDepartment =====");
+        System.out.println("\n===== TEST 3: seller findAll =====");
         result = sellerDao.findAll();
         result.forEach(System.out::println);
+
+        System.out.println("\n===== TEST 4: seller insert =====");
+//        Seller newSeller = new Seller(null,"Greg","greg@gmai.com", LocalDate.now(),3000.0,dep);
+//        sellerDao.insert(newSeller);
+//        System.out.println("Inserted! New ID: " + newSeller.getId());
+
+
+
+
     }
 }
