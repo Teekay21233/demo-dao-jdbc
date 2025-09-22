@@ -20,7 +20,10 @@ public class Main {
         System.out.println("\n===== TEST 2: seller findByDepartment =====");
         Department dep = new Department(2,null);
         List<Seller> result = sellerDao.findByDepartment(dep);
+        result.forEach(System.out::println);
 
+        System.out.println("\n===== TEST 2: seller findByDepartment =====");
+        result = sellerDao.findAll();
         result.forEach(System.out::println);
     }
 }
