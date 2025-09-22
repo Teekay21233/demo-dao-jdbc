@@ -1,9 +1,8 @@
-package model.entities.model.entities;
-
-import model.entities.Department;
+package model.entities;
 
 import java.io.Serial;
 import java.io.Serializable;
+import java.time.LocalDate;
 import java.time.LocalDate;
 import java.util.Objects;
 
