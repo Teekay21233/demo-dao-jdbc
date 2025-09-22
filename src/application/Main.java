@@ -3,7 +3,10 @@ package application;
 import model.dao.DaoFactory;
 import model.dao.SellerDao;
 
+import model.entities.Department;
 import model.entities.Seller;
+
+import java.util.List;
 
 public class Main {
     public static void main(String[] args) {
@@ -12,7 +15,12 @@ public class Main {
 
         System.out.println("===== TEST 1: seller findById =====");
         Seller seller = sellerDao.findById(3);
-
         System.out.println(seller);
+
+        System.out.println("\n===== TEST 2: seller findByDepartment =====");
+        Department dep = new Department(2,null);
+        List<Seller> result = sellerDao.findByDepartment(dep);
+
+        result.forEach(System.out::println);
     }
 }
