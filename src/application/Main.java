@@ -28,9 +28,16 @@ public class Main {
         result.forEach(System.out::println);
 
         System.out.println("\n===== TEST 4: seller insert =====");
-//        Seller newSeller = new Seller(null,"Greg","greg@gmai.com", LocalDate.now(),3000.0,dep);
-//        sellerDao.insert(newSeller);
-//        System.out.println("Inserted! New ID: " + newSeller.getId());
+        Seller newSeller = new Seller(null,"Greg","greg@gmai.com", LocalDate.now(),3000.0,dep);
+        sellerDao.insert(newSeller);
+        System.out.println("Inserted! New ID: " + newSeller.getId());
+
+
+        System.out.println("\n===== TEST 5: seller insert =====");
+        seller = sellerDao.findById(1);
+        seller.setName("Martha Waine");
+        sellerDao.update(seller);
+        System.out.println("Update completed");
 
 
 
