@@ -26,5 +26,3 @@ Both entities have their own DAO interfaces and JDBC implementations, making the
 
 ---
 
-## 🗂 Project Structure
-
